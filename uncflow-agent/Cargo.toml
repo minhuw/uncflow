@@ -13,7 +13,7 @@ path = "lib.rs"
 
 [dependencies]
 uncflow-raw = { path = "../uncflow-raw", features = ["skylake"] }
-nix = { version = "0.30.1", features = ["sched", "fs", "mman"] }
+nix = { version = "0.31.1", features = ["sched", "fs", "mman"] }
 prometheus = { version = "0.14.0", features = ["process"] }
 clap = { version = "4.4", features = ["derive"] }
 serde = { version = "1.0", features = ["derive"] }
